@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>像素字体模拟器</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+<div id="app" class="page" v-cloak>
+    <div class="game-console-gba-sp">
+        <div class="screen" v-if="power">
+            <pre class="text">{{input}}</pre>
+        </div>
+    </div>
+
+    <textarea class="input" v-model="input" rows="4"></textarea>
+
+    <button class="button-power" @click="power = !power">电源</button>
+</div>
+
+<script src="js/app.js" type="module"></script>
+
+</body>
+</html>
